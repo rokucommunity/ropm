@@ -6,6 +6,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 
 
+## [0.11.12](https://github.com/rokucommunity/ropm/compare/0.11.11...v0.11.12) - 2026-12-11
+### Changed
+ - Security enhancements ([#161](https://github.com/rokucommunity/ropm/pull/161), [#164](https://github.com/rokucommunity/ropm/pull/164), [#166](https://github.com/rokucommunity/ropm/pull/166), [#167](https://github.com/rokucommunity/ropm/pull/167), [#168](https://github.com/rokucommunity/ropm/pull/168), [#171](https://github.com/rokucommunity/ropm/pull/171))
+ - upgrade to [brighterscript@0.73.9](https://github.com/rokucommunity/brighterscript/blob/v0.73.9/CHANGELOG.md#0739---2026-12-11). Notable changes since 0.73.3:
+     - Security enhancements ([#1804](https://github.com/rokucommunity/brighterscript/pull/1804), [#1805](https://github.com/rokucommunity/brighterscript/pull/1805), [#1854](https://github.com/rokucommunity/brighterscript/pull/1854), [#1873](https://github.com/rokucommunity/brighterscript/pull/1873), [#1875](https://github.com/rokucommunity/brighterscript/pull/1875), [#1882](https://github.com/rokucommunity/brighterscript/pull/1882), [#1951](https://github.com/rokucommunity/brighterscript/pull/1951), [#1955](https://github.com/rokucommunity/brighterscript/pull/1955), [#1974](https://github.com/rokucommunity/brighterscript/pull/1974), [#2014](https://github.com/rokucommunity/brighterscript/pull/2014))
+     - Give `AND` higher precedence than OR in the parser ([#1999](https://github.com/rokucommunity/brighterscript/pull/1999))
+     - Scrape roku docs from the dev-doc gitlab repo ([#1981](https://github.com/rokucommunity/brighterscript/pull/1981))
+     - Add `...` (DotDotDot) token to the lexer ([#1896](https://github.com/rokucommunity/brighterscript/pull/1896))
+ - upgrade to [roku-deploy@3.18.5](https://github.com/rokucommunity/roku-deploy/blob/v3.18.5/CHANGELOG.md#3185---2026-12-11). Notable changes since 3.18.4:
+     - Security enhancements ([#399](https://github.com/rokucommunity/roku-deploy/pull/399), [#401](https://github.com/rokucommunity/roku-deploy/pull/401), [#430](https://github.com/rokucommunity/roku-deploy/pull/430), [#439](https://github.com/rokucommunity/roku-deploy/pull/439), [#444](https://github.com/rokucommunity/roku-deploy/pull/444), [#460](https://github.com/rokucommunity/roku-deploy/pull/460), [#474](https://github.com/rokucommunity/roku-deploy/pull/474), [#480](https://github.com/rokucommunity/roku-deploy/pull/480))
+### Fixed
+ - Fix brsdoc type prefixing for indented comments, array types, and interface methods ([#169](https://github.com/rokucommunity/ropm/pull/169))
+
+
+
 ## [0.11.11](https://github.com/rokucommunity/ropm/compare/0.11.10...v0.11.11) - 2026-09-09
 ### Changed
  - Security enhancements ([#159](https://github.com/rokucommunity/ropm/pull/159))
