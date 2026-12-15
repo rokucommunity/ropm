@@ -6,6 +6,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 
 
+## [0.11.13](https://github.com/rokucommunity/ropm/compare/0.11.12...v0.11.13) - 2026-12-15
+### Changed
+ - upgrade to [brighterscript@0.73.10](https://github.com/rokucommunity/brighterscript/blob/v0.73.10/CHANGELOG.md#07310---2026-12-15).
+
+
+
 ## [0.11.12](https://github.com/rokucommunity/ropm/compare/0.11.11...v0.11.12) - 2026-12-11
 ### Changed
  - Security enhancements ([#161](https://github.com/rokucommunity/ropm/pull/161), [#164](https://github.com/rokucommunity/ropm/pull/164), [#166](https://github.com/rokucommunity/ropm/pull/166), [#167](https://github.com/rokucommunity/ropm/pull/167), [#168](https://github.com/rokucommunity/ropm/pull/168), [#171](https://github.com/rokucommunity/ropm/pull/171))
